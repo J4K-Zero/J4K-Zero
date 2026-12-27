@@ -6,7 +6,7 @@
 
 ## J4K Zero
 
-Software developer building reliable and accessible applications for Android, the web, and messaging platforms. My work focuses on performance, clean design, and practical user experience.
+Overall developer building powerful, reliable, and accessible applications for Android, the web, and messaging platforms. My work focuses on performance, clean design, and practical user experience.
 
 ### Focus
 
