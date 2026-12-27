@@ -55,7 +55,9 @@ My work focuses on products that are **fast, reliable, and easy to use**. Every 
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=js,ts,py,php,html,css,java,kotlin&perline=8" alt="Languages" />
+<img src="https://skillicons.dev/icons?i=c,cpp,cs,java,kotlin,scala,zig,py,js,ts,php,ruby,rust,dart&perline=14" alt="Languages row 1" />
+
+<img src="https://skillicons.dev/icons?i=go,swift,lua,perl,r,haskell,elixir,clojure,html,css,graphql,wasm,powershell,bash&perline=14" alt="Languages row 2" />
 
 </div>
 
