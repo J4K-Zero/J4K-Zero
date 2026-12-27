@@ -6,7 +6,7 @@
 
 ## J4K Zero
 
-Full-stack developer building reliable and accessible applications for Android, the web, and messaging platforms, with a focus on performance, clean design, and practical user experience.
+Building reliable and accessible applications for Android, the web, and messaging platforms, with a focus on performance, clean design, and practical user experience.
 
 ### Focus
 
