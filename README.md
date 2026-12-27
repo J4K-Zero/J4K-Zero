@@ -4,7 +4,7 @@
 
 # J4K Zero
 
-**Building powerful Android, web, and messaging applications.**
+**Independent Developer — building powerful Android, web, and messaging applications.**
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2600&pause=900&color=F97316&center=true&vCenter=true&width=760&lines=Android+Applications;Web+Applications;Messaging+Bots;Developer+Tools" alt="J4K Zero typing animation" />
 
