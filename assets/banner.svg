@@ -13,10 +13,10 @@
   <text class="main" x="72" y="142" fill="#ffffff">J4K</text>
   <text class="main" x="72" y="262" fill="#fb923c">Zero</text>
   <rect class="divider" x="560" y="58" width="5" height="224" rx="3" fill="#facc15"/>
-  <text class="kicker" x="612" y="104" fill="#fde68a">INDEPENDENT DEVELOPER</text>
-  <text class="headline" x="612" y="168" fill="#ffffff">Software Applications</text>
-  <text class="sub" x="612" y="222" fill="#e9d5ff">Developer tools and digital solutions</text>
-  <text class="sub" x="612" y="262" fill="#e9d5ff">for everyone</text>
+  <text class="kicker" x="612" y="104" fill="#fde68a">OFFICIAL GITHUB ACCOUNT</text>
+  <text class="headline" x="612" y="168" fill="#ffffff">Independent Developer</text>
+  <text class="sub" x="612" y="222" fill="#e9d5ff">Software applications, developer tools</text>
+  <text class="sub" x="612" y="262" fill="#e9d5ff">and digital solutions for everyone</text>
   <rect x="18" y="18" width="1164" height="304" rx="18" fill="none" stroke="#ffffff" stroke-opacity="0.22" stroke-width="2"/>
   <rect x="18" y="18" width="1164" height="304" rx="18" fill="none" stroke="#facc15" stroke-width="4" stroke-linecap="round" stroke-dasharray="340 2596">
     <animate attributeName="stroke-dashoffset" values="2936;0" dur="6s" repeatCount="indefinite"/>
