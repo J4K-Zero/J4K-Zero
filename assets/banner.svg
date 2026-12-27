@@ -2,23 +2,23 @@
   <style>
     .ghost{font-family:Arial,Helvetica,sans-serif;font-size:300px;font-weight:900;fill:#ffffff;opacity:.08}
     .main{font-family:Arial,Helvetica,sans-serif;font-size:118px;font-weight:900}
-    .kicker{font-family:Arial,Helvetica,sans-serif;font-size:25px;font-weight:700;letter-spacing:4px}
-    .headline{font-family:Arial,Helvetica,sans-serif;font-size:52px;font-weight:800}
-    .sub{font-family:Arial,Helvetica,sans-serif;font-size:25px}
+    .kicker{font-family:Arial,Helvetica,sans-serif;font-size:17px;font-weight:700;letter-spacing:5px}
+    .headline{font-family:Arial,Helvetica,sans-serif;font-size:42px;font-weight:800}
+    .sub{font-family:Arial,Helvetica,sans-serif;font-size:23px}
     .divider{animation:pulse 2.4s ease-in-out infinite alternate}
     @keyframes pulse{from{opacity:.45}to{opacity:1}}
   </style>
   <rect width="1200" height="340" fill="#1b0733"/>
-  <text class="ghost" x="-28" y="292">J4K</text>
-  <text class="main" x="72" y="142" fill="#ffffff">J4K</text>
-  <text class="main" x="72" y="262" fill="#fb923c">Zero</text>
-  <rect class="divider" x="560" y="58" width="5" height="224" rx="3" fill="#facc15"/>
-  <text class="kicker" x="612" y="104" fill="#fde68a">OFFICIAL GITHUB ACCOUNT</text>
-  <text class="headline" x="612" y="168" fill="#ffffff">Independent Developer</text>
-  <text class="sub" x="612" y="222" fill="#e9d5ff">Software applications, developer tools</text>
-  <text class="sub" x="612" y="262" fill="#e9d5ff">and digital solutions for everyone</text>
-  <rect x="18" y="18" width="1164" height="304" rx="18" fill="none" stroke="#ffffff" stroke-opacity="0.22" stroke-width="2"/>
-  <rect x="18" y="18" width="1164" height="304" rx="18" fill="none" stroke="#facc15" stroke-width="4" stroke-linecap="round" stroke-dasharray="340 2596">
-    <animate attributeName="stroke-dashoffset" values="2936;0" dur="6s" repeatCount="indefinite"/>
+  <text class="ghost" x="24" y="300">J4K</text>
+  <text class="main" x="56" y="150" fill="#ffffff">J4K</text>
+  <text class="main" x="56" y="258" fill="#fb923c">Zero</text>
+  <rect class="divider" x="560" y="54" width="4" height="232" rx="3" fill="#fb923c"/>
+  <text class="kicker" x="606" y="104" fill="#fde68a">OFFICIAL GITHUB ACCOUNT</text>
+  <text class="headline" x="606" y="164" fill="#ffffff">Independent Developer</text>
+  <text class="sub" x="606" y="218" fill="#e9d5ff">Software applications, developer tools</text>
+  <text class="sub" x="606" y="252" fill="#e9d5ff">and digital solutions for everyone</text>
+  <rect x="20" y="20" width="1160" height="300" rx="18" fill="none" stroke="#ffffff" stroke-opacity="0.22" stroke-width="2"/>
+  <rect x="20" y="20" width="1160" height="300" rx="18" fill="none" stroke="#fb923c" stroke-width="4" stroke-linecap="round" stroke-dasharray="400 2520">
+    <animate attributeName="stroke-dashoffset" values="2920;0" dur="6s" repeatCount="indefinite"/>
   </rect>
 </svg>
