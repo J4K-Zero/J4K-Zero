@@ -4,9 +4,9 @@
 
 </div>
 
-## J4K Zero
+# J4K Zero
 
-Building reliable and accessible applications for Android, the web, and messaging platforms, with a focus on performance, clean design, and practical user experience.
+Building powerful Android, web, and messaging applications.
 
 ### Focus
 
@@ -19,7 +19,7 @@ Building reliable and accessible applications for Android, the web, and messagin
 
 - **AyosGram** — Grammar correction for English, Tagalog, and Taglish
 - **J4K BotHost Local** — Local hosting for Telegram and Discord bots
-- **J4K iTeach Tools** — Developer and automation utilities
+- **J4K Zero Tools** — Developer and automation utilities
 
 ### Languages
 
@@ -45,6 +45,6 @@ Building reliable and accessible applications for Android, the web, and messagin
 
 <div align="center">
 
-**J4K iTeach, Inc.**
+**J4K Zero**
 
 </div>
