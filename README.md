@@ -96,10 +96,11 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=J4K-Zero&show_icons=true&theme=tokyonight&hide_border=true&title_color=f97316&icon_color=facc15&text_color=ffffff&bg_color=0d1117" alt="J4K Zero GitHub stats" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=J4K-Zero&theme=tokyonight" alt="J4K Zero GitHub stats" />
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=J4K-Zero&theme=tokyonight&hide_border=true&ring=f97316&fire=facc15&currStreakLabel=f97316" alt="J4K Zero GitHub streak" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=J4K-Zero&layout=compact&theme=tokyonight&hide_border=true&title_color=f97316&text_color=ffffff&bg_color=0d1117" alt="J4K Zero top languages" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=J4K-Zero&theme=tokyonight" alt="J4K Zero top languages" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=J4K-Zero&theme=tokyonight" alt="J4K Zero most commit language" />
 
 </div>
 
