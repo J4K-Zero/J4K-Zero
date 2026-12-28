@@ -1,14 +1,13 @@
 <div align="center">
 
-<img src="./assets/banner.svg" width="100%" alt="J4K Zero — Building software that works for everyone" />
+<img src="./assets/banner.svg" width="100%" alt="J4K Zero, Independent Developer. Software applications, developer tools and digital solutions for everyone." />
 
-<a href="https://github.com/J4K-Zero">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2600&pause=900&color=F97316&center=true&vCenter=true&width=820&height=42&lines=Welcome+to+J4K+Zero;Android+Applications+and+Developer+Tools;Bots%2C+Automation+and+Web+Solutions;Open+Source+Software+and+Digital+Solutions" alt="Typing animation" />
-</a>
+<img src="./assets/caption.svg" width="720" alt="Welcome to J4K Zero. Android applications and developer tools. Bots, automation and web solutions. Open source software and digital solutions." />
 
-<br/>
+<p align="center">
+  <sub>Open-source software and digital solutions, built fast, reliable and accessible for everyone.</sub>
+</p>
 
-<img src="https://komarev.com/ghpvc/?username=J4K-Zero&label=Profile%20views&color=9333ea&style=for-the-badge" alt="Profile views" />
 <a href="https://github.com/J4K-Zero?tab=followers"><img src="https://img.shields.io/github/followers/J4K-Zero?label=Followers&style=for-the-badge&color=9333ea&logo=github&logoColor=white" alt="Followers" /></a>
 <img src="https://img.shields.io/badge/Independent%20Developer-J4K%20Zero-581c87?style=for-the-badge&logo=github&logoColor=white" alt="Independent Developer" />
 <img src="https://img.shields.io/badge/Open%20Source-%F0%9F%92%9C-9333ea?style=for-the-badge" alt="Open Source" />
